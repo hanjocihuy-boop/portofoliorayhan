@@ -36,7 +36,7 @@
     color: white;
     padding: 20px;
     text-align: center;
-    left: -250px; /* disembunyikan */
+    left: -250px;
     transition: 0.3s;
     z-index: 999;
 }
@@ -51,6 +51,7 @@
     margin-bottom: 10px;
 }
 
+/* MENU */
 .menu a {
     display: block;
     color: white;
@@ -84,12 +85,15 @@
 section {
     min-height: 100vh;
     padding: 40px 20px;
+    color: white;
 }
 
 /* HOME */
 #home {
-    background: url('./img/1.jpeg') no-repeat center;
+    background: url('./img/1.jpeg');
     background-size: cover;
+    background-position: center center; /* fokus tengah */
+    background-repeat: no-repeat;
     display: flex;
     align-items: center;
 }
@@ -98,23 +102,35 @@ section {
     font-size: 28px;
 }
 
-/* BACKGROUND */
+/* TENTANG */
 #tentang {
-    background: url('img/4.jpeg') no-repeat center;
+    background: url('img/4.jpeg');
     background-size: cover;
+    background-position: center;
 }
 
+/* CONTACT */
 #contact {
-    background: url('img/2.jpeg') no-repeat center;
+    background: url('img/2.jpeg');
     background-size: cover;
+    background-position: center;
 }
 
+/* EMAIL */
 #email {
-    background: url('img/5.jpeg') no-repeat center;
+    background: url('img/5.jpeg');
     background-size: cover;
+    background-position: center;
     position: relative;
 }
 
+/* TEXT BIAR RAPI */
+h4, p {
+    line-height: 1.6;
+    max-width: 700px;
+}
+
+/* FOOTER */
 .footer-email {
     position: absolute;
     bottom: 10px;
@@ -122,7 +138,7 @@ section {
     transform: translateX(-50%);
 }
 
-/* RESPONSIVE LAPTOP */
+/* RESPONSIVE (LAPTOP) */
 @media (min-width: 768px) {
     .sidebar {
         left: 0;
@@ -174,27 +190,50 @@ section {
 
 <section id="home">
     <div>
-        <h1>Perkenalkan, Nama Saya Rayhan</h1>
-        <p>Seorang pelajar SMK SANTANA 2 CIBATU</p>
+        <h1>Perkenalkan, Nama Saya Rayhan Muhamad Sadyra Sasmita</h1>
+        <p>Seorang pelajar dari SMK SANTANA 2 CIBATU</p>
     </div>
 </section>
 
 <section id="tentang">
-    <h2>Tentang Saya</h2>
-    <p>
-        Saya adalah pelajar jurusan RPL yang tertarik pada teknologi, pemrograman,
-        desain digital, dan pengelolaan data. Saya terus mengembangkan skill dan siap bekerja dalam tim.
-    </p>
+<h2>Tentang Saya</h2>
+<h4>
+Perkenalkan, nama saya Rayhan Muhamad Sadyra Sasmita. 
+Saat ini saya merupakan seorang pelajar yang sedang menempuh pendidikan di SMK SANTANA 2 CIBATU, 
+dengan jurusan Rekayasa Perangkat Lunak (RPL).
+
+Saya memiliki ketertarikan yang besar dalam bidang teknologi, pemrograman, 
+pengelolaan data digital, dan desain digital. Selama proses pembelajaran, 
+saya berusaha untuk terus mengembangkan kemampuan baik dari segi akademik 
+maupun keterampilan praktik.
+
+Selain itu, saya juga memiliki komitmen untuk menjadi pribadi yang disiplin, 
+bertanggung jawab, dan mampu bekerja sama dengan baik dalam tim.
+
+Melalui kesempatan ini, saya berharap dapat memperoleh pengalaman, wawasan, 
+serta pembelajaran baru yang dapat membantu saya dalam mengembangkan potensi diri secara maksimal.
+
+Demikian perkenalan dari saya, atas perhatian dan kesempatan yang diberikan, 
+saya ucapkan terima kasih.
+</h4>
 </section>
 
 <section id="contact">
     <h2>Contact</h2>
-    <p>No HP: 085724351859</p>
+    <p>No HP aktif: 085724351859</p>
+    <h4>
+    Untuk keperluan komunikasi lebih lanjut, silakan menghubungi saya melalui kontak yang tertera.
+    Saya akan merespons secepat mungkin.
+    </h4>
 </section>
 
 <section id="email">
     <h2>Email</h2>
     <p>Email: hanjocihuy@gmail.com</p>
+    <h4>
+    Untuk komunikasi resmi maupun pertanyaan lebih lanjut, mohon hubungi saya melalui email di atas.
+    Saya akan merespons dengan segera.
+    </h4>
 
     <div class="footer-email">
         <p>&COPY; Portofolio Rayhan</p>
